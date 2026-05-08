@@ -1,6 +1,6 @@
 libras = float(input("Cuántas libras de chicharrón compraste? "))
 costo_libra = float(input("Cuánto costó la libra? "))
-cantidad = float(input("Cuántas pupusas salen de esa compra? "))
+cantidad = float(input("Cuántas pupusas salen de esa compra en total? "))
 precio_venta = float(input("A qué precio vendes cada puspusa? "))
 
 costo_total = libras*costo_libra
